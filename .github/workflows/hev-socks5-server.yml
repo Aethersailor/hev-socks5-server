@@ -11,8 +11,6 @@ on:
       - '!.github/**'
       - '!AGENTS.md'
       - '.github/workflows/hev-socks5-server.yml'
-  schedule:
-    - cron: '37 2 * * *'
   workflow_dispatch:
 
 permissions:
